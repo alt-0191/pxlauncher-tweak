@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<lint>
+    <!-- These files intentionally resolve Xposed and Launcher3 private internals. -->
+    <issue id="PrivateApi">
+        <ignore path="src/main/java/dev/alt0191/pxlaunchertweak/Compatibility.kt" />
+        <ignore path="src/main/java/dev/alt0191/pxlaunchertweak/ModuleMain.kt" />
+        <ignore path="src/main/java/dev/alt0191/pxlaunchertweak/hook" />
+    </issue>
+    <issue id="DiscouragedPrivateApi">
+        <ignore path="src/main/java/dev/alt0191/pxlaunchertweak/ModuleMain.kt" />
+    </issue>
+    <issue id="DiscouragedApi">
+        <ignore path="src/main/java/dev/alt0191/pxlaunchertweak/hook/animation/AnimationHooks.kt" />
+    </issue>
+</lint>

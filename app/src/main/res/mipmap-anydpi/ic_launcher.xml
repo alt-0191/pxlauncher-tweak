@@ -1,0 +1,10 @@
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/launcher_blue"/>
+    <foreground>
+        <layer-list>
+            <item android:drawable="@drawable/launcher_shadow"/>
+            <item android:drawable="@drawable/launcher_mark"/>
+        </layer-list>
+    </foreground>
+    <monochrome android:drawable="@drawable/launcher_mark"/>
+</adaptive-icon>
